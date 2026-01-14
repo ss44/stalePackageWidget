@@ -1,0 +1,13 @@
+{
+  "id": "stalePackages",
+  "name": "Stale Package Viewer",
+  "description": "Displays the number of updates available for installed packages.",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "icon": "widgets",
+  "type": "widget",
+  "component": "./StalePackages.qml",
+  "settings": "./StalePackagesSettings.qml",
+  "permissions": ["settings_read", "settings_write", "proccess"]
+}
+
